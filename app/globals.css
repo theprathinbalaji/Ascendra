@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FFFDF7;
+  --foreground: #111827;
+  --hero-yellow: #FACC15;
+  --electric-cyan: #38BDF8;
+  --action-coral: #FB7185;
+  --victory-emerald: #34D399;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer components {
+  .comic-halftone {
+    background-image: radial-gradient(#111827 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+
+  .comic-card {
+    @apply bg-white border-[2.5px] border-[#111827] rounded-xl shadow-[4px_4px_0px_#111827] transition-all duration-150;
+  }
+
+  .comic-card-completed {
+    @apply bg-[#ECFDF5] border-[2.5px] border-[#111827] rounded-xl shadow-[4px_4px_0px_#111827];
+  }
+
+  .comic-btn {
+    @apply inline-flex items-center justify-center gap-2 font-bold border-[2.5px] border-[#111827] rounded-lg px-4 py-2.5 shadow-[4px_4px_0px_#111827] transition-all duration-100 active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0px_#111827] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .speech-bubble {
+    @apply relative bg-[#FEF9C3] border-[2.5px] border-[#111827] rounded-xl p-4 shadow-[4px_4px_0px_#111827];
+  }
 }
