@@ -1,9 +1,5 @@
 # Ascendra
 
-## Demo Video
-
-- **[Watch Working Demo Video on Google Drive](https://drive.google.com/file/d/1AhCaptCD01wZxcJ7rtjlrfVaPOG7smD7/view?usp=sharing)**
-
 ## Vercel app link
 - **[https://ascendra-career.vercel.app/]**
 
