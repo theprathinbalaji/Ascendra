@@ -41,7 +41,7 @@ Ascendra is an AI-assisted career development workspace for university students.
 ## Quick Local Setup
 
 ```bash
-git clone <YOUR_PUBLIC_REPO_URL>
+git clone ascendra
 cd ascendra
 npm install
 cp .env.example .env.local
